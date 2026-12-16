@@ -1,3 +1,5 @@
+> **Ce fond d'écran a déménagé** dans [bey0ne/wallpapers](https://github.com/bey0ne/wallpapers), avec tous mes autres fonds d'écran. Version PC : [pc/lorenz-chaos](https://github.com/bey0ne/wallpapers/tree/main/pc/lorenz-chaos), version Android : [android/lorenz-chaos](https://github.com/bey0ne/wallpapers/tree/main/android/lorenz-chaos). Ce dépôt est archivé : les nouvelles versions sont publiées là-bas.
+
 # Lorenz Chaos — fond d'écran Wallpaper Engine
 
 Attracteur de Lorenz en 3D temps réel (WebGL 2) : ~900 trajectoires chaotiques avec traînées 3D,
